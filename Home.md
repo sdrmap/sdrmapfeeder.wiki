@@ -1,4 +1,4 @@
-![](https://github.com/chaos-consulting/adsberry/raw/master/adsb_finallx.png)
+![](https://raw.githubusercontent.com/sdrmap/.github/refs/heads/main/sdrmap_v4.png)
 
 This is a spare time project of some people interested in planes, ships, radiosondes maps and stuff.
 
